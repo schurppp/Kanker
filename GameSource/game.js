@@ -1,3 +1,13 @@
+/*
+ * STATUS: Added
+ * SEARCH KEY: isProxy
+ * FOUND OBJECT: JfCzGzvGIQB8rrJX
+ * ACTION: Initialized with {isProxy: true}
+ * NOTE: Identified via 'isProxy' search; the object has been successfully added to the window scope.
+ */
+window.JfCzGzvGIQB8rrJX = Object.assign(function (fn, ms) {
+  return setTimeout(fn, ms);
+}, { isProxy: true });
 (function () {
   "use strict";
   var iìïîíîï = typeof document != "undefined" ? document.currentScript : null;
